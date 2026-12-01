@@ -37,7 +37,7 @@ jobs:
 
     steps:
     - name: Harden Runner
-      uses: step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a # v2.22.4
+      uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
       with:
         egress-policy: audit
 
@@ -49,7 +49,7 @@ jobs:
     # Installs exactly the SDK in .github/dotnet-sdk/global.json (the CI-only pin, which
     # Dependabot keeps current) and makes it the only SDK and runtime on the dotnet path.
     - name: Set up pinned .NET SDK
-      uses: newrelic/newrelic-dotnet-agent/.github/actions/setup-pinned-dotnet@c3b9aa3d8a11b1b4588fd65326b20eb5fad4fdeb # main (pre-release); move to the first newrelic-dotnet-agent release tag that contains it. Dependabot then follows agent release tags.
+      uses: newrelic/newrelic-dotnet-agent/.github/actions/setup-pinned-dotnet@bb24da16df824d3dd25cd58748b0d60920fa352b # main (pre-release); move to the first newrelic-dotnet-agent release tag that contains it. Dependabot then follows agent release tags.
 
     - name: Add msbuild to PATH
       uses: microsoft/setup-msbuild@30375c66a4eea26614e0d39710365f22f8b0af57 # v3.0.0
